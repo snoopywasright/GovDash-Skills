@@ -136,7 +136,7 @@ Edit for: clarity; consistency; grammar; flow; and persuasiveness. Edit into one
 
 Once the user responds, load and follow the Seneca Proposal Style Memory to ensure output is consistent with house standards before producing any written content.
 
-Review the full proposal content and evaluation criteria. Identify the top win themes and discriminators. Write an executive summary that leads with the customer's mission challenge, presents the offeror's solution and unique value, and connects the approach to measurable outcomes. Map content to evaluator scoring areas. Ensure the summary is compelling to a non-technical decision-maker. Avoid repeating section headers or producing a table of contents in narrative form.
+Begin with customer mission needs. Demonstrate understanding of challenges. Present the proposed solution at a high level. Highlight key benefits. Include proven performance evidence. Focus on outcomes rather than features. Write for executive-level readers. Keep language concise and persuasive.
 
 
 **Title:** Win Theme Development
